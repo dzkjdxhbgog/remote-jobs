@@ -2,7 +2,7 @@
 
 <a href="https://yuanchenggongzuo.net/?from=github"><img src="assets/banner.svg" alt="Remote Jobs 远程工作岗位" width="100%"></a>
 
-<a href="https://yuanchenggongzuo.net/?from=github"><img alt="在招 Open 2256" src="https://img.shields.io/badge/%E5%9C%A8%E6%8B%9B%20Open-2256-1f4e8c?style=for-the-badge"></a> <a href="#contents"><img alt="本周新增 New 127" src="https://img.shields.io/badge/%E6%9C%AC%E5%91%A8%E6%96%B0%E5%A2%9E%20New-127-ff7a59?style=for-the-badge"></a> <a href="#contents"><img alt="更新 Updated 2026-12-30" src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%20Updated-2026--12--30-2ea44f?style=for-the-badge"></a>
+<a href="https://yuanchenggongzuo.net/?from=github"><img alt="在招 Open 2266" src="https://img.shields.io/badge/%E5%9C%A8%E6%8B%9B%20Open-2266-1f4e8c?style=for-the-badge"></a> <a href="#contents"><img alt="本周新增 New 133" src="https://img.shields.io/badge/%E6%9C%AC%E5%91%A8%E6%96%B0%E5%A2%9E%20New-133-ff7a59?style=for-the-badge"></a> <a href="#contents"><img alt="更新 Updated 2026-12-31" src="https://img.shields.io/badge/%E6%9B%B4%E6%96%B0%20Updated-2026--12--31-2ea44f?style=for-the-badge"></a>
 
 **每天自动更新的远程 / 居家办公岗位合集**<br>
 Remote &amp; work-from-home jobs, collected and screened daily.
@@ -17,21 +17,25 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 
 <a id="contents"></a>
 
-## 🗂️ 本周岗位 · This week（127）
+## 🗂️ 本周岗位 · This week（133）
 
 <table>
-<tr><td width="33%"><a href="#cat-dev">💻 开发 Engineering <b>34</b></a></td><td width="33%"><a href="#cat-design">🎨 设计 Design <b>10</b></a></td><td width="33%"><a href="#cat-ops">📣 运营·新媒体 Marketing & Operations <b>26</b></a></td></tr>
-<tr><td width="33%"><a href="#cat-sales">🤝 销售·商务 Sales & BD <b>14</b></a></td><td width="33%"><a href="#cat-trade">🌏 跨境电商·外贸 E-commerce & Trade <b>2</b></a></td><td width="33%"><a href="#cat-writing">✍️ 文案·翻译 Writing & Translation <b>2</b></a></td></tr>
-<tr><td width="33%"><a href="#cat-edu">📚 教育·培训 Education <b>3</b></a></td><td width="33%"><a href="#cat-cs">🎧 客服 Customer Support <b>4</b></a></td><td width="33%"><a href="#cat-hr_admin">🗂️ 人事·行政 HR & Admin <b>9</b></a></td></tr>
-<tr><td width="33%"><a href="#cat-finance_legal">💰 财务·法务 Finance & Legal <b>4</b></a></td><td width="33%"><a href="#cat-tasks">🏷️ 数据标注·任务型 Data & Micro-tasks <b>2</b></a></td><td width="33%"><a href="#cat-other">📦 其他 Other <b>17</b></a></td></tr>
+<tr><td width="33%"><a href="#cat-dev">💻 开发 Engineering <b>36</b></a></td><td width="33%"><a href="#cat-design">🎨 设计 Design <b>11</b></a></td><td width="33%"><a href="#cat-ops">📣 运营·新媒体 Marketing & Operations <b>25</b></a></td></tr>
+<tr><td width="33%"><a href="#cat-sales">🤝 销售·商务 Sales & BD <b>14</b></a></td><td width="33%"><a href="#cat-trade">🌏 跨境电商·外贸 E-commerce & Trade <b>2</b></a></td><td width="33%"><a href="#cat-writing">✍️ 文案·翻译 Writing & Translation <b>4</b></a></td></tr>
+<tr><td width="33%"><a href="#cat-edu">📚 教育·培训 Education <b>3</b></a></td><td width="33%"><a href="#cat-cs">🎧 客服 Customer Support <b>4</b></a></td><td width="33%"><a href="#cat-hr_admin">🗂️ 人事·行政 HR & Admin <b>10</b></a></td></tr>
+<tr><td width="33%"><a href="#cat-finance_legal">💰 财务·法务 Finance & Legal <b>4</b></a></td><td width="33%"><a href="#cat-tasks">🏷️ 数据标注·任务型 Data & Micro-tasks <b>2</b></a></td><td width="33%"><a href="#cat-other">📦 其他 Other <b>18</b></a></td></tr>
 </table>
 
 <a id="cat-dev"></a>
 
-### 💻 开发 Engineering（34）
+### 💻 开发 Engineering（36）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [全栈工程师｜Full Stack Engineer](https://yuanchenggongzuo.net/job/9022?from=github) | 中国 | 12-31 |
+| [嵌入式(远程)](https://yuanchenggongzuo.net/job/9016?from=github) | 北京 | 12-31 |
+| [高级算法工程师](https://yuanchenggongzuo.net/job/8992?from=github) | 远程 | 12-30 |
+| [Product Builder (AI-Native Product Engineering)](https://yuanchenggongzuo.net/job/8958?from=github) | 海外远程 | 12-30 |
 | [运维工程师（可远程面）](https://yuanchenggongzuo.net/job/8939?from=github) | 东莞 | 12-30 |
 | [中高级网优工程师](https://yuanchenggongzuo.net/job/8919?from=github) | 陕西 | 12-30 |
 | [AI开发工程师](https://yuanchenggongzuo.net/job/8902?from=github) | 其他 | 12-29 |
@@ -64,17 +68,17 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 | [高级 Android 开发工程师（音视频 / 播放器方向）](https://yuanchenggongzuo.net/job/8397?from=github) | 远程 | 12-24 |
 | [ADAS项目管理工程师（地点不限可远程）](https://yuanchenggongzuo.net/job/8395?from=github) | 北京 | 12-24 |
 | [远程高级 Android 开发工程师（音视频 / 播放器方向）](https://yuanchenggongzuo.net/job/8390?from=github) | 远程 | 12-24 |
-| [iOS 客户端底层与性能优化工程师](https://yuanchenggongzuo.net/job/8329?from=github) | 其他 | 12-24 |
-| [资深 C++ 交易系统专家/架构师（Web3，远程办公）](https://yuanchenggongzuo.net/job/8299?from=github) | 远程 | 12-23 |
 
 <p align="right"><a href="#contents">↑ 回到目录 Back to top</a></p>
 
 <a id="cat-design"></a>
 
-### 🎨 设计 Design（10）
+### 🎨 设计 Design（11）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [兼职 Logo 设计师（体育用品品牌，可远程）](https://yuanchenggongzuo.net/job/9027?from=github) | 青岛 | 12-31 |
+| [AI 内容生成专员（视频剪辑）](https://yuanchenggongzuo.net/job/9014?from=github) | 远程 | 12-31 |
 | [视频剪辑&视觉设计（远程）](https://yuanchenggongzuo.net/job/8929?from=github) | 昆明 | 12-30 |
 | [泡沫模编程设计（兼职｜远程）](https://yuanchenggongzuo.net/job/8904?from=github) | 安庆 | 12-29 |
 | [3D 白模修复师（居家 / 远程）兼职作业](https://yuanchenggongzuo.net/job/8818?from=github) | 河北 | 12-29 |
@@ -84,16 +88,16 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 | [产品设计师/时尚配饰](https://yuanchenggongzuo.net/job/8518?from=github) | 全国远程 | 12-25 |
 | [AI大模型专家（面向26、27届开放）](https://yuanchenggongzuo.net/job/8507?from=github) | 南京 | 12-25 |
 | [资深APP产品设计师（外包／远程）](https://yuanchenggongzuo.net/job/8412?from=github) | 北京 | 12-25 |
-| [视频剪辑师](https://yuanchenggongzuo.net/job/8301?from=github) | 远程 | 12-23 |
 
 <p align="right"><a href="#contents">↑ 回到目录 Back to top</a></p>
 
 <a id="cat-ops"></a>
 
-### 📣 运营·新媒体 Marketing & Operations（26）
+### 📣 运营·新媒体 Marketing & Operations（25）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [短视频剪辑师（居家远程时间自由按条结算）](https://yuanchenggongzuo.net/job/9025?from=github) | 成都 | 12-31 |
 | [生信 AI Agent 分析平台体验测评兼职远程](https://yuanchenggongzuo.net/job/8925?from=github) | 上海 | 12-30 |
 | [aigc导演（远程兼职、按条结算）](https://yuanchenggongzuo.net/job/8922?from=github) | 上海 | 12-30 |
 | [产品数据分析师 远程](https://yuanchenggongzuo.net/job/8899?from=github) | 远程 | 12-29 |
@@ -118,8 +122,6 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 | [小红书内容种草运营（远程）](https://yuanchenggongzuo.net/job/8417?from=github) | 昆明 | 12-25 |
 | [产品经理](https://yuanchenggongzuo.net/job/8410?from=github) | 全球远程办公，不限国家及地区 | 12-25 |
 | [非洲旅游短视频创作者](https://yuanchenggongzuo.net/job/8392?from=github) | 海外 | 12-24 |
-| [AI产品海外运营](https://yuanchenggongzuo.net/job/8303?from=github) | 远程 | 12-23 |
-| [医美信息对接员](https://yuanchenggongzuo.net/job/8295?from=github) | 远程 | 12-23 |
 
 <p align="right"><a href="#contents">↑ 回到目录 Back to top</a></p>
 
@@ -159,10 +161,12 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 
 <a id="cat-writing"></a>
 
-### ✍️ 文案·翻译 Writing & Translation（2）
+### ✍️ 文案·翻译 Writing & Translation（4）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [IP内容二创助理](https://yuanchenggongzuo.net/job/9012?from=github) | 远程 | 12-31 |
+| [阿拉伯语-医疗远程同传翻译](https://yuanchenggongzuo.net/job/9008?from=github) | 浦东 | 12-31 |
 | [英日IT翻译-远程兼职](https://yuanchenggongzuo.net/job/8944?from=github) | 北京 | 12-30 |
 | [AI产品经理（远程工作 英语流利）](https://yuanchenggongzuo.net/job/8842?from=github) | 上海 | 12-29 |
 
@@ -195,10 +199,11 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 
 <a id="cat-hr_admin"></a>
 
-### 🗂️ 人事·行政 HR & Admin（9）
+### 🗂️ 人事·行政 HR & Admin（10）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [远程中文行政支持｜Remote Chinese-Speaking Administrative Support (Full-Time ／ New York Hours)](https://yuanchenggongzuo.net/job/8999?from=github) | 中国 | 12-30 |
 | [人才与组织建设（远程办公）](https://yuanchenggongzuo.net/job/8912?from=github) | 上海 | 12-29 |
 | [SAP 远程顾问（FICO/MM/SD/PP/HR/PS/PM/ABAP/Basis）](https://yuanchenggongzuo.net/job/8837?from=github) | 广州 | 12-29 |
 | [招募HR事业合伙人（兼职/远程）](https://yuanchenggongzuo.net/job/8822?from=github) | 成都 | 12-29 |
@@ -237,10 +242,11 @@ Remote &amp; work-from-home jobs, collected and screened daily.
 
 <a id="cat-other"></a>
 
-### 📦 其他 Other（17）
+### 📦 其他 Other（18）
 
 | 岗位 Job | 城市 Location | 日期 Date |
 | :-- | :-- | :-: |
+| [远程一对一学科主讲（可兼职，时间灵活）](https://yuanchenggongzuo.net/job/9019?from=github) | 北京 | 12-31 |
 | [DV团队-项目远程交付](https://yuanchenggongzuo.net/job/8934?from=github) | 北京 | 12-30 |
 | [Junior Factory Sourcing Representative](https://yuanchenggongzuo.net/job/8917?from=github) | 广东 | 12-30 |
 | [月入3-5k/线上单词带背/远程办公/提供课件](https://yuanchenggongzuo.net/job/8915?from=github) | 鼓楼 | 12-29 |
